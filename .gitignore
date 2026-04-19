@@ -19,3 +19,7 @@ darc-docs/.docusaurus
 darc-docs/build
 darc-docs/static/api
 darc-js/dist
+
+# Python
+__pycache__/
+*.py[cod]
